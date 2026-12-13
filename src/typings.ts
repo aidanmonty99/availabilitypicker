@@ -1,1 +1,1 @@
-export type MenuState = "closed" | "open" | "closing" | "opening";
+export type PopoverState = "closed" | "open" | "closing" | "opening";

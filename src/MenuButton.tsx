@@ -1,11 +1,11 @@
 import "./App.css";
 import * as constants from "./constants.ts";
 import { useRef, useState, useEffect } from "react";
-import type { MenuState } from "./typings.ts";
+import type { PopoverState } from "./typings.ts";
 
 function MenuButton(props: {
-  currentMenuState: MenuState;
-  setMenuState: React.Dispatch<React.SetStateAction<MenuState>>;
+  currentMenuState: PopoverState;
+  setMenuState: React.Dispatch<React.SetStateAction<PopoverState>>;
 }) {
   const handleClick = () => {
     // Only trigger if it's not already animating

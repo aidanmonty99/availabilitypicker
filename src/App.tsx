@@ -3,11 +3,14 @@ import "./App.css";
 import Calendar from "./Calendar.tsx";
 import MenuButton from "./MenuButton.tsx";
 import MenuNavigation from "./MenuNavigation.tsx";
-import type { MenuState } from "./typings.ts";
+import type { PopoverState } from "./typings.ts";
 import Account from "./Account.tsx";
+import AccountNavigation from "./AccountNavigation.tsx";
 
 function App() {
-  const [currentMenuState, setMenuState] = useState<MenuState>("closed");
+  const [currentMenuState, setMenuState] = useState<PopoverState>("closed");
+  const [currentAccountState, setAccountState] =
+    useState<PopoverState>("closed");
   return (
     <>
       <MenuNavigation
@@ -19,8 +22,12 @@ function App() {
           currentMenuState={currentMenuState}
           setMenuState={setMenuState}
         />
-        <Account />
+        <Account
+          currentAccountState={currentAccountState}
+          setAccountState={setAccountState}
+        />
       </section>
+      <AccountNavigation currentAccountState={currentAccountState} />
       <section id="center">
         <Calendar />
       </section>

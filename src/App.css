@@ -108,6 +108,30 @@
   z-index: 4;
 }
 
+#account-navigation {
+  position: fixed;
+  top: 50px;
+  right: 20px;
+  z-index: 3;
+  border-radius: 10px;
+  background-color: white;
+  border: 1px solid var(--text);
+  height: max-content;
+  width: 120px;
+  .account-navigation-text {
+    margin: 10px 0;
+  }
+}
+
+.account-navigation-open {
+  display: flex;
+  flex-direction: column;
+}
+
+.account-navigation-closed {
+  display: none;
+}
+
 #center {
   display: flex;
   flex-direction: row;
@@ -209,8 +233,8 @@ thead {
 }
 
 tr {
-  display: flex; /* Removes strict table-row restrictions */
-  width: max-content; /* Shrinks the row to fit its content */
+  display: flex;
+  width: max-content;
 }
 
 .interior-cell {

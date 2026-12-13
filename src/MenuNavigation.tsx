@@ -1,11 +1,11 @@
 import "./App.css";
 import * as constants from "./constants.ts";
 import { useRef, useState, useEffect } from "react";
-import type { MenuState } from "./typings.ts";
+import type { PopoverState } from "./typings.ts";
 
 function MenuNavigation(props: {
-  currentMenuState: MenuState;
-  setMenuState: React.Dispatch<React.SetStateAction<MenuState>>;
+  currentMenuState: PopoverState;
+  setMenuState: React.Dispatch<React.SetStateAction<PopoverState>>;
 }) {
   const getClassName = (): string => {
     switch (props.currentMenuState) {
